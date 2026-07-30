@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  --color-navy: #0B1C3D;
+  --color-navy-light: #0d2148;
+  --color-navy-dark: #07132B;
+  --color-gold: #C4922A;
+  --color-gold-dark: #A87B1E;
+  --color-cream: #F7F6F2;
+  --color-white: #FFFFFF;
+  --color-gray-300: #9CA3AF;
+  --color-gray-400: #6B7280;
+  --color-gray-700: #374151;
+  --color-gray-900: #111827;
+  --font-heading: 'Libre Baskerville', serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+}
+
+p, span, a, li, label, input, textarea, select, button {
+  font-family: var(--font-body);
+}
